@@ -5,6 +5,9 @@ Minimal real-time Twitter/X client over WebSocket, in Node and Python: connect t
 - X quick start: https://1322.io/docs/x
 - Full event reference: https://1322.io/docs
 - Platform page: https://1322.io/platforms/x
+- Keyless 60s-delayed public sandbox (no signup): https://1322.io/sandbox (`curl -N "https://1322.io/api/v1/sandbox/stream?platform=x"`)
+- Coding agents & read-only MCP (`https://1322.io/mcp`): https://1322.io/agents
+- 2026 X API pay-per-use vs flat-feed cost calculator: https://1322.io/blog/twitter-api-pricing
 - Piping tracked tweets into a Discord channel: https://1322.io/blog/twitter-to-discord-bot
 
 ## Your key and stream
@@ -103,6 +106,7 @@ X Starter is $250/month for 100 accounts, WebSocket included. A one-day evaluati
 - [1322-client](https://github.com/1322monitors/1322-client) - installable, typed version of this script (npm)
 - [kol-tweet-alert-bot](https://github.com/1322monitors/kol-tweet-alert-bot) - contract-address detection + Telegram alerts
 - [prediction-market-router](https://github.com/1322monitors/prediction-market-router) - keyword match + webhook router
+- [1322-signal-observatory](https://github.com/1322monitors/1322-signal-observatory) - zero-dependency Node and Python Twitter Snowflake latency verifiers
 - [social-monitor-examples](https://github.com/1322monitors/social-monitor-examples) - minimal consumers, one per source
 
 PRs welcome.
